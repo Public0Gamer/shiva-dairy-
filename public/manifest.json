@@ -1,0 +1,17 @@
+{
+  "name": "Shiva Dairy Asalatganj",
+  "short_name": "Shiva Dairy",
+  "description": "Shiva Dairy Asalatganj — Milk Testing, 10-Day Billing & Invoice System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7f4",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

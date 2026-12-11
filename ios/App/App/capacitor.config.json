@@ -1,0 +1,13 @@
+{
+	"appId": "com.shivadairy.asalatganj",
+	"appName": "Shiva Dairy Asalatganj",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "http",
+		"cleartext": true
+	},
+	"packageClassList": [
+		"FilesystemPlugin",
+		"SharePlugin"
+	]
+}
